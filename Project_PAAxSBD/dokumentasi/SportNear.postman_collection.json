@@ -1,0 +1,660 @@
+{
+  "info": {
+    "name": "SportNear Laravel API",
+    "description": "Postman collection SportNear. Folder dibagi per fitur dan setiap request menyebutkan role pengguna. Jalankan Login Customer untuk mengisi variable token dan Login Admin untuk mengisi variable admin_token.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "01 Health - Role Guest",
+      "item": [
+        {
+          "name": "Health Check",
+          "request": {
+            "description": "Role: Guest. Mengecek API berjalan.",
+            "method": "GET",
+            "header": [
+              { "key": "Accept", "value": "application/json" }
+            ],
+            "url": "{{base_url}}/api/health"
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "02 Authentication - Role Guest Customer Admin",
+      "item": [
+        {
+          "name": "Register Customer",
+          "request": {
+            "description": "Role: Guest. Membuat akun customer baru.",
+            "method": "POST",
+            "header": [
+              { "key": "Accept", "value": "application/json" },
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": \"Customer Baru\",\n  \"email\": \"customerbaru@sportnear.test\",\n  \"password\": \"password\",\n  \"password_confirmation\": \"password\"\n}"
+            },
+            "url": "{{base_url}}/api/register"
+          },
+          "response": []
+        },
+        {
+          "name": "Login Customer",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "const json = pm.response.json();",
+                  "if (json.data && json.data.token) { pm.collectionVariables.set('token', json.data.token); }"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "description": "Role: Guest. Login sebagai customer dan menyimpan token ke variable token.",
+            "method": "POST",
+            "header": [
+              { "key": "Accept", "value": "application/json" },
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"email\": \"customer@sportnear.test\",\n  \"password\": \"password\"\n}"
+            },
+            "url": "{{base_url}}/api/login"
+          },
+          "response": []
+        },
+        {
+          "name": "Login Admin",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "const json = pm.response.json();",
+                  "if (json.data && json.data.token) { pm.collectionVariables.set('admin_token', json.data.token); }"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "description": "Role: Guest. Login sebagai admin dan menyimpan token ke variable admin_token.",
+            "method": "POST",
+            "header": [
+              { "key": "Accept", "value": "application/json" },
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"email\": \"admin@sportnear.test\",\n  \"password\": \"password\"\n}"
+            },
+            "url": "{{base_url}}/api/login"
+          },
+          "response": []
+        },
+        {
+          "name": "Me Customer/Admin",
+          "request": {
+            "description": "Role: Customer/Admin. Mengambil profil user dari token.",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                { "key": "token", "value": "{{token}}", "type": "string" }
+              ]
+            },
+            "method": "GET",
+            "header": [
+              { "key": "Accept", "value": "application/json" }
+            ],
+            "url": "{{base_url}}/api/me"
+          },
+          "response": []
+        },
+        {
+          "name": "Logout Customer/Admin",
+          "request": {
+            "description": "Role: Customer/Admin. Logout stateless JWT.",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                { "key": "token", "value": "{{token}}", "type": "string" }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              { "key": "Accept", "value": "application/json" }
+            ],
+            "url": "{{base_url}}/api/logout"
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "03 Public Data - Role Guest",
+      "item": [
+        {
+          "name": "Get Categories",
+          "request": {
+            "description": "Role: Guest. Mengambil semua kategori.",
+            "method": "GET",
+            "header": [
+              { "key": "Accept", "value": "application/json" }
+            ],
+            "url": "{{base_url}}/api/categories"
+          },
+          "response": []
+        },
+        {
+          "name": "Get Category Detail",
+          "request": {
+            "description": "Role: Guest. Mengambil detail kategori.",
+            "method": "GET",
+            "header": [
+              { "key": "Accept", "value": "application/json" }
+            ],
+            "url": "{{base_url}}/api/categories/{{category_id}}"
+          },
+          "response": []
+        },
+        {
+          "name": "Get Places",
+          "request": {
+            "description": "Role: Guest. Mengambil daftar fasilitas. Query latitude/longitude/radius opsional untuk jarak PostGIS.",
+            "method": "GET",
+            "header": [
+              { "key": "Accept", "value": "application/json" }
+            ],
+            "url": "{{base_url}}/api/places?latitude={{latitude}}&longitude={{longitude}}&radius=3000"
+          },
+          "response": []
+        },
+        {
+          "name": "Get Place Detail",
+          "request": {
+            "description": "Role: Guest. Mengambil detail fasilitas.",
+            "method": "GET",
+            "header": [
+              { "key": "Accept", "value": "application/json" }
+            ],
+            "url": "{{base_url}}/api/places/{{place_id}}"
+          },
+          "response": []
+        },
+        {
+          "name": "Get Recommendations",
+          "request": {
+            "description": "Role: Guest/Customer/Admin. Rekomendasi memakai ST_Distance dan ST_DWithin.",
+            "method": "GET",
+            "header": [
+              { "key": "Accept", "value": "application/json" }
+            ],
+            "url": "{{base_url}}/api/recommendations?latitude={{latitude}}&longitude={{longitude}}&radius=3000&limit=10"
+          },
+          "response": []
+        },
+        {
+          "name": "Get Sumbersari Polygon",
+          "request": {
+            "description": "Role: Guest. Mengambil GeoJSON polygon Sumbersari.",
+            "method": "GET",
+            "header": [
+              { "key": "Accept", "value": "application/json" }
+            ],
+            "url": "{{base_url}}/api/areas/sumbersari"
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "04 Spatial Analysis - Role Guest Admin UI",
+      "item": [
+        {
+          "name": "Spatial Buffer",
+          "request": {
+            "description": "Role: Guest/Admin UI. Analisis fasilitas dalam radius. Menggunakan ST_Buffer, ST_Intersects, ST_Distance.",
+            "method": "GET",
+            "header": [
+              { "key": "Accept", "value": "application/json" }
+            ],
+            "url": "{{base_url}}/api/spatial/buffer?latitude={{latitude}}&longitude={{longitude}}&radius=1000"
+          },
+          "response": []
+        },
+        {
+          "name": "Spatial Metrics",
+          "request": {
+            "description": "Role: Guest/Admin UI. Mengambil luas Sumbersari dan panjang jalan. Menggunakan ST_Area dan ST_Length.",
+            "method": "GET",
+            "header": [
+              { "key": "Accept", "value": "application/json" }
+            ],
+            "url": "{{base_url}}/api/spatial/metrics"
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "05 Favorites - Role Customer Admin",
+      "item": [
+        {
+          "name": "Get My Favorites",
+          "request": {
+            "description": "Role: Customer/Admin. Mengambil favorite milik user login.",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                { "key": "token", "value": "{{token}}", "type": "string" }
+              ]
+            },
+            "method": "GET",
+            "header": [
+              { "key": "Accept", "value": "application/json" }
+            ],
+            "url": "{{base_url}}/api/favorites"
+          },
+          "response": []
+        },
+        {
+          "name": "Add Favorite",
+          "request": {
+            "description": "Role: Customer/Admin. Body wajib place_id.",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                { "key": "token", "value": "{{token}}", "type": "string" }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              { "key": "Accept", "value": "application/json" },
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"place_id\": {{place_id}}\n}"
+            },
+            "url": "{{base_url}}/api/favorites"
+          },
+          "response": []
+        },
+        {
+          "name": "Remove Favorite",
+          "request": {
+            "description": "Role: Customer/Admin. Menghapus favorite berdasarkan place id.",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                { "key": "token", "value": "{{token}}", "type": "string" }
+              ]
+            },
+            "method": "DELETE",
+            "header": [
+              { "key": "Accept", "value": "application/json" }
+            ],
+            "url": "{{base_url}}/api/favorites/{{place_id}}"
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "06 Reviews - Role Guest Customer Admin",
+      "item": [
+        {
+          "name": "Get Place Reviews",
+          "request": {
+            "description": "Role: Guest. Mengambil review fasilitas.",
+            "method": "GET",
+            "header": [
+              { "key": "Accept", "value": "application/json" }
+            ],
+            "url": "{{base_url}}/api/places/{{place_id}}/reviews"
+          },
+          "response": []
+        },
+        {
+          "name": "Create Review",
+          "request": {
+            "description": "Role: Customer/Admin. Rating wajib 1-5, comment opsional.",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                { "key": "token", "value": "{{token}}", "type": "string" }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              { "key": "Accept", "value": "application/json" },
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"rating\": 5,\n  \"comment\": \"Tempat nyaman dan bersih.\"\n}"
+            },
+            "url": "{{base_url}}/api/places/{{place_id}}/reviews"
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "07 Admin Dashboard - Role Admin",
+      "item": [
+        {
+          "name": "Dashboard",
+          "request": {
+            "description": "Role: Admin. Ringkasan jumlah fasilitas, kategori, review, rating rata-rata.",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                { "key": "token", "value": "{{admin_token}}", "type": "string" }
+              ]
+            },
+            "method": "GET",
+            "header": [
+              { "key": "Accept", "value": "application/json" }
+            ],
+            "url": "{{base_url}}/api/admin/dashboard"
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "08 Admin Places CRUD - Role Admin",
+      "item": [
+        {
+          "name": "Get Admin Places",
+          "request": {
+            "description": "Role: Admin. Mengambil daftar fasilitas untuk CRUD.",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                { "key": "token", "value": "{{admin_token}}", "type": "string" }
+              ]
+            },
+            "method": "GET",
+            "header": [
+              { "key": "Accept", "value": "application/json" }
+            ],
+            "url": "{{base_url}}/api/admin/places"
+          },
+          "response": []
+        },
+        {
+          "name": "Create Place Multipart",
+          "request": {
+            "description": "Role: Admin. Tambah fasilitas. Required: category_id, name, address, latitude, longitude. Optional: image_file, description, phone, opening_hours, google_maps_url, rating, review_count, price_range.",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                { "key": "token", "value": "{{admin_token}}", "type": "string" }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              { "key": "Accept", "value": "application/json" }
+            ],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                { "key": "category_id", "value": "{{category_id}}", "type": "text" },
+                { "key": "name", "value": "Tempat Test Postman", "type": "text" },
+                { "key": "address", "value": "Alamat test postman", "type": "text" },
+                { "key": "description", "value": "Deskripsi fasilitas test", "type": "text" },
+                { "key": "phone", "value": "0800000000", "type": "text" },
+                { "key": "opening_hours", "value": "08.00 - 17.00", "type": "text" },
+                { "key": "google_maps_url", "value": "https://maps.google.com/?q=-8.1647,113.7156", "type": "text" },
+                { "key": "latitude", "value": "{{latitude}}", "type": "text" },
+                { "key": "longitude", "value": "{{longitude}}", "type": "text" },
+                { "key": "rating", "value": "4.5", "type": "text" },
+                { "key": "review_count", "value": "0", "type": "text" },
+                { "key": "image_file", "type": "file", "src": "" }
+              ]
+            },
+            "url": "{{base_url}}/api/admin/places"
+          },
+          "response": []
+        },
+        {
+          "name": "Update Place Multipart",
+          "request": {
+            "description": "Role: Admin. Edit fasilitas. Gunakan POST multipart agar upload file image_file terbaca.",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                { "key": "token", "value": "{{admin_token}}", "type": "string" }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              { "key": "Accept", "value": "application/json" }
+            ],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                { "key": "category_id", "value": "{{category_id}}", "type": "text" },
+                { "key": "name", "value": "Tempat Test Postman Updated", "type": "text" },
+                { "key": "address", "value": "Alamat test postman updated", "type": "text" },
+                { "key": "latitude", "value": "{{latitude}}", "type": "text" },
+                { "key": "longitude", "value": "{{longitude}}", "type": "text" },
+                { "key": "rating", "value": "4.7", "type": "text" },
+                { "key": "review_count", "value": "0", "type": "text" },
+                { "key": "image_file", "type": "file", "src": "" }
+              ]
+            },
+            "url": "{{base_url}}/api/admin/places/{{place_id}}"
+          },
+          "response": []
+        },
+        {
+          "name": "Delete Place",
+          "request": {
+            "description": "Role: Admin. Menghapus fasilitas dan file gambar lokal jika ada.",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                { "key": "token", "value": "{{admin_token}}", "type": "string" }
+              ]
+            },
+            "method": "DELETE",
+            "header": [
+              { "key": "Accept", "value": "application/json" }
+            ],
+            "url": "{{base_url}}/api/admin/places/{{place_id}}"
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "09 Admin Categories CRUD - Role Admin",
+      "item": [
+        {
+          "name": "Get Admin Categories",
+          "request": {
+            "description": "Role: Admin. List kategori.",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                { "key": "token", "value": "{{admin_token}}", "type": "string" }
+              ]
+            },
+            "method": "GET",
+            "header": [
+              { "key": "Accept", "value": "application/json" }
+            ],
+            "url": "{{base_url}}/api/admin/categories"
+          },
+          "response": []
+        },
+        {
+          "name": "Create Category",
+          "request": {
+            "description": "Role: Admin. Required: name. Optional: description, icon.",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                { "key": "token", "value": "{{admin_token}}", "type": "string" }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              { "key": "Accept", "value": "application/json" },
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": \"Kategori Test Postman\",\n  \"description\": \"Kategori untuk testing\",\n  \"icon\": \"test.png\"\n}"
+            },
+            "url": "{{base_url}}/api/admin/categories"
+          },
+          "response": []
+        },
+        {
+          "name": "Update Category",
+          "request": {
+            "description": "Role: Admin. Required: name. Optional: description, icon.",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                { "key": "token", "value": "{{admin_token}}", "type": "string" }
+              ]
+            },
+            "method": "PUT",
+            "header": [
+              { "key": "Accept", "value": "application/json" },
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": \"Kategori Test Updated\",\n  \"description\": \"Kategori update\",\n  \"icon\": \"test-updated.png\"\n}"
+            },
+            "url": "{{base_url}}/api/admin/categories/{{category_id}}"
+          },
+          "response": []
+        },
+        {
+          "name": "Delete Category",
+          "request": {
+            "description": "Role: Admin. Tidak bisa hapus kategori yang masih digunakan fasilitas.",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                { "key": "token", "value": "{{admin_token}}", "type": "string" }
+              ]
+            },
+            "method": "DELETE",
+            "header": [
+              { "key": "Accept", "value": "application/json" }
+            ],
+            "url": "{{base_url}}/api/admin/categories/{{category_id}}"
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "10 Skenario Testing",
+      "item": [
+        {
+          "name": "Scenario Guest - Places With Polygon",
+          "request": {
+            "description": "Behavior: Guest membuka halaman map. Jalankan Get Places dan Get Sumbersari Polygon pada folder Public Data.",
+            "method": "GET",
+            "header": [
+              { "key": "Accept", "value": "application/json" }
+            ],
+            "url": "{{base_url}}/api/places"
+          },
+          "response": []
+        },
+        {
+          "name": "Scenario Customer - Favorite Flow",
+          "request": {
+            "description": "Behavior: Login Customer lalu Add Favorite, Get My Favorites, Remove Favorite.",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                { "key": "token", "value": "{{token}}", "type": "string" }
+              ]
+            },
+            "method": "GET",
+            "header": [
+              { "key": "Accept", "value": "application/json" }
+            ],
+            "url": "{{base_url}}/api/favorites"
+          },
+          "response": []
+        },
+        {
+          "name": "Scenario Admin - Spatial Dashboard",
+          "request": {
+            "description": "Behavior: Login Admin lalu buka dashboard. Frontend memanggil spatial metrics dan buffer.",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                { "key": "token", "value": "{{admin_token}}", "type": "string" }
+              ]
+            },
+            "method": "GET",
+            "header": [
+              { "key": "Accept", "value": "application/json" }
+            ],
+            "url": "{{base_url}}/api/spatial/metrics"
+          },
+          "response": []
+        },
+        {
+          "name": "Scenario Admin - Upload Image Place",
+          "request": {
+            "description": "Behavior: Admin tambah/edit fasilitas dengan image_file multipart. Pilih file pada form-data sebelum send.",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                { "key": "token", "value": "{{admin_token}}", "type": "string" }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              { "key": "Accept", "value": "application/json" }
+            ],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                { "key": "category_id", "value": "{{category_id}}", "type": "text" },
+                { "key": "name", "value": "Scenario Upload Place", "type": "text" },
+                { "key": "address", "value": "Alamat scenario upload", "type": "text" },
+                { "key": "latitude", "value": "{{latitude}}", "type": "text" },
+                { "key": "longitude", "value": "{{longitude}}", "type": "text" },
+                { "key": "image_file", "type": "file", "src": "" }
+              ]
+            },
+            "url": "{{base_url}}/api/admin/places"
+          },
+          "response": []
+        }
+      ]
+    }
+  ],
+  "variable": [
+    { "key": "base_url", "value": "http://127.0.0.1:8000" },
+    { "key": "token", "value": "" },
+    { "key": "admin_token", "value": "" },
+    { "key": "place_id", "value": "1" },
+    { "key": "category_id", "value": "1" },
+    { "key": "latitude", "value": "-8.1647" },
+    { "key": "longitude", "value": "113.7156" }
+  ]
+}

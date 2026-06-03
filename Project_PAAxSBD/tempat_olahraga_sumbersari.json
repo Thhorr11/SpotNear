@@ -1,0 +1,802 @@
+[
+  {
+    "category": "Badminton",
+    "name": "DMG Badminton Club",
+    "address": "jl simpang karimata no 236, Gumuk Kerang, Sumbersari, Kec. Sumbersari, Kabupaten Jember, Jawa Timur 68121",
+    "description": "Tempat Fitness",
+    "phone": "0877-5566-2007",
+    "rating": 4.9,
+    "review_count": 9,
+    "opening_hours": "Selasa:[14.00–20.00], Rabu:[14.00–20.00], Kamis:[14.00–20.00], Jumat:[14.00–20.00], Sabtu:[Tutup], Minggu:[Tutup], Senin:[14.00–20.00]",
+    "google_maps_url": "https://www.google.com/maps?cid=15227204805391978630",
+    "latitude": -8.178295499999999,
+    "longitude": 113.715858,
+    "geom": {
+      "type": "Point",
+      "coordinates": [
+        113.715858,
+        -8.178295499999999
+      ]
+    }
+  },
+  {
+    "category": "Badminton",
+    "name": "GOR DJOEANG 45",
+    "address": "Jl. Mastrip No.164, Krajan Timur, Sumbersari, Kec. Sumbersari, Kabupaten Jember, Jawa Timur 68121",
+    "description": "Kompleks Olahraga",
+    "phone": null,
+    "rating": 4.5,
+    "review_count": 488,
+    "opening_hours": "34",
+    "google_maps_url": "https://www.google.com/maps?cid=5421600798021678146",
+    "latitude": -8.160121199999999,
+    "longitude": 113.7205352,
+    "geom": {
+      "type": "Point",
+      "coordinates": [
+        113.7205352,
+        -8.160121199999999
+      ]
+    }
+  },
+  {
+    "category": "Badminton",
+    "name": "Lapangan Bulu Tangkis",
+    "address": "RP64+2RX, Lingkungan Sumber Pak, Kebonsari, Kec. Sumbersari, Kabupaten Jember, Jawa Timur 68122",
+    "description": "Lapangan Bulutangkis",
+    "phone": null,
+    "rating": 43,
+    "review_count": 43,
+    "opening_hours": "43",
+    "google_maps_url": "https://www.google.com/maps?cid=1386336581871415515",
+    "latitude": -8.189886999999999,
+    "longitude": 113.7071134,
+    "geom": {
+      "type": "Point",
+      "coordinates": [
+        113.7071134,
+        -8.189886999999999
+      ]
+    }
+  },
+  {
+    "category": "Badminton",
+    "name": "Lapangan Bulutangkis",
+    "address": "RPF4+GX8, Tegal Boto Lor, Sumbersari, Kec. Sumbersari, Kabupaten Jember, Jawa Timur 68121",
+    "description": "Klub Olahraga",
+    "phone": null,
+    "rating": 4.3,
+    "review_count": 21,
+    "opening_hours": "Selasa:[Buka 24 jam], Rabu:[Buka 24 jam], Kamis:[Buka 24 jam], Jumat:[Buka 24 jam], Sabtu:[Buka 24 jam], Minggu:[Buka 24 jam], Senin:[Buka 24 jam]",
+    "google_maps_url": "https://www.google.com/maps?cid=11930168720398978329",
+    "latitude": -8.176204199999999,
+    "longitude": 113.7074402,
+    "geom": {
+      "type": "Point",
+      "coordinates": [
+        113.7074402,
+        -8.176204199999999
+      ]
+    }
+  },
+  {
+    "category": "Badminton",
+    "name": "Lapangan Jawa 7",
+    "address": "RPJ9+Q58, Jl. Jawa 7, Tegal Boto Lor, Sumbersari, Kec. Sumbersari, Kabupaten Jember, Jawa Timur 68121",
+    "description": "Lapangan Bulutangkis",
+    "phone": null,
+    "rating": 4,
+    "review_count": 1,
+    "opening_hours": "Selasa:[Buka 24 jam], Rabu:[Buka 24 jam], Kamis:[Buka 24 jam], Jumat:[Buka 24 jam], Sabtu:[Buka 24 jam], Minggu:[Buka 24 jam], Senin:[Buka 24 jam]",
+    "google_maps_url": "https://www.google.com/maps?cid=13484015314887967562",
+    "latitude": -8.168075199999999,
+    "longitude": 113.71795929999999,
+    "geom": {
+      "type": "Point",
+      "coordinates": [
+        113.71795929999999,
+        -8.168075199999999
+      ]
+    }
+  },
+  {
+    "category": "Badminton",
+    "name": "Santawi Senar Badminton",
+    "address": "Lingkungan Sumberdand, Kebonsari, Kec. Sumbersari, Kabupaten Jember, Jawa Timur 68122",
+    "description": "Gelanggang bulu tangkis",
+    "phone": "0897-4896-408",
+    "rating": 4.7,
+    "review_count": 18,
+    "opening_hours": "43",
+    "google_maps_url": "https://www.google.com/maps?cid=12812714711943878236",
+    "latitude": -8.183293299999999,
+    "longitude": 113.704544,
+    "geom": {
+      "type": "Point",
+      "coordinates": [
+        113.704544,
+        -8.183293299999999
+      ]
+    }
+  },
+  {
+    "category": "Futsal",
+    "name": "Elpashindo Futsal",
+    "address": "Jl. Mastrip No.59A-N, Krajan Timur, Sumbersari, Kec. Sumbersari, Kabupaten Jember, Jawa Timur 68121",
+    "description": "Lapangan Futsal,Kompleks Olahraga",
+    "phone": "0896-1281-8715",
+    "rating": 4,
+    "review_count": 255,
+    "opening_hours": "Selasa:[08.00–00.00], Rabu:[08.00–00.00], Kamis:[08.00–00.00], Jumat:[08.00–00.00], Sabtu:[08.00–00.00], Minggu:[08.00–00.00], Senin:[08.00–00.00]",
+    "google_maps_url": "https://www.google.com/maps?cid=17702254725929937239",
+    "latitude": -8.159424999999999,
+    "longitude": 113.718239,
+    "geom": {
+      "type": "Point",
+      "coordinates": [
+        113.718239,
+        -8.159424999999999
+      ]
+    }
+  },
+  {
+    "category": "Futsal",
+    "name": "Futsal Hobi4D Jember",
+    "address": "RP74+F85, Lingkungan Sumber Pak, Kebonsari, Kec. Sumbersari, Kabupaten Jember, Jawa Timur 68122",
+    "description": "Lapangan Futsal",
+    "phone": null,
+    "rating": 43,
+    "review_count": 43,
+    "opening_hours": "Selasa:[09.15–20.15], Rabu:[09.15–20.15], Kamis:[09.15–20.15], Jumat:[Tutup], Sabtu:[09.15–20.15], Minggu:[09.15–20.15], Senin:[09.15–20.15]",
+    "google_maps_url": "https://www.google.com/maps?cid=12660546455106202063",
+    "latitude": -8.186357899999999,
+    "longitude": 113.70586109999999,
+    "geom": {
+      "type": "Point",
+      "coordinates": [
+        113.70586109999999,
+        -8.186357899999999
+      ]
+    }
+  },
+  {
+    "category": "Futsal",
+    "name": "Jember Mini Soccer",
+    "address": "Jl. Singosari No.7, Lingkungan Sadengan, Kebonsari, Kec. Sumbersari, Kabupaten Jember, Jawa Timur 68117",
+    "description": "Lapangan Sepak Bola",
+    "phone": "0813-8579-5399",
+    "rating": 4.8,
+    "review_count": 25,
+    "opening_hours": "Selasa:[07.00–00.00], Rabu:[07.00–00.00], Kamis:[07.00–00.00], Jumat:[07.00–00.00], Sabtu:[07.00–00.00], Minggu:[07.00–00.00], Senin:[07.00–00.00]",
+    "google_maps_url": "https://www.google.com/maps?cid=8840641703259077023",
+    "latitude": -8.1853731,
+    "longitude": 113.7144586,
+    "geom": {
+      "type": "Point",
+      "coordinates": [
+        113.7144586,
+        -8.1853731
+      ]
+    }
+  },
+  {
+    "category": "Futsal",
+    "name": "Kejuaran Futsal",
+    "address": "Jl. Batu Raden 1 No.09, Lingkungan Panji, Tegalgede, Kec. Sumbersari, Kabupaten Jember, Jawa Timur 68128",
+    "description": "Lapangan Futsal",
+    "phone": null,
+    "rating": 43,
+    "review_count": 43,
+    "opening_hours": "43",
+    "google_maps_url": "https://www.google.com/maps?cid=5428917008120770098",
+    "latitude": -8.1590604,
+    "longitude": 113.7186445,
+    "geom": {
+      "type": "Point",
+      "coordinates": [
+        113.7186445,
+        -8.1590604
+      ]
+    }
+  },
+  {
+    "category": "Futsal",
+    "name": "Lapangan futsal dan basket",
+    "address": "Jl. Tawang Mangu 6 No.12, Lingkungan Krajan Bar, Tegalgede, Kec. Sumbersari, Kabupaten Jember, Jawa Timur 68124",
+    "description": "Kompleks Olahraga",
+    "phone": null,
+    "rating": 43,
+    "review_count": 43,
+    "opening_hours": "43",
+    "google_maps_url": "https://www.google.com/maps?cid=10096209298055929520",
+    "latitude": -8.1533099,
+    "longitude": 113.72701599999999,
+    "geom": {
+      "type": "Point",
+      "coordinates": [
+        113.72701599999999,
+        -8.1533099
+      ]
+    }
+  },
+  {
+    "category": "Futsal",
+    "name": "LAPANGAN RT 03",
+    "address": "Blk. O-P No.3, Tegal Boto Kidul, Sumbersari, Kec. Sumbersari, Kabupaten Jember, Jawa Timur 68124",
+    "description": "Lapangan Futsal",
+    "phone": null,
+    "rating": 5,
+    "review_count": 2,
+    "opening_hours": "43",
+    "google_maps_url": "https://www.google.com/maps?cid=4325925204963198036",
+    "latitude": -8.1791799,
+    "longitude": 113.7259526,
+    "geom": {
+      "type": "Point",
+      "coordinates": [
+        113.7259526,
+        -8.1791799
+      ]
+    }
+  },
+  {
+    "category": "Futsal",
+    "name": "Olimpico Futsal",
+    "address": "Jl. Perumahan Gn. Batu, Gumuk Kerang, Sumbersari, Kec. Sumbersari, Kabupaten Jember, Jawa Timur 68121",
+    "description": "Lapangan Futsal",
+    "phone": "0812-1775-5501",
+    "rating": 3.7,
+    "review_count": 36,
+    "opening_hours": "43",
+    "google_maps_url": "https://www.google.com/maps?cid=15469782568658472977",
+    "latitude": -8.1781448,
+    "longitude": 113.7153656,
+    "geom": {
+      "type": "Point",
+      "coordinates": [
+        113.7153656,
+        -8.1781448
+      ]
+    }
+  },
+  {
+    "category": "Futsal",
+    "name": "RUSH Badminton Academy",
+    "address": "sebelah Neutron - Kampus, Jl. Kalimantan Gg. 14, Krajan Timur, Sumbersari, Kec. Sumbersari, Kabupaten Jember, Jawa Timur 68121",
+    "description": "Lapangan Bulutangkis",
+    "phone": "0851-0547-0333",
+    "rating": 4.6,
+    "review_count": 525,
+    "opening_hours": "Selasa:[07.00–23.00], Rabu:[07.00–23.00], Kamis:[07.00–23.00], Jumat:[07.00–23.00], Sabtu:[07.00–23.00], Minggu:[07.00–23.00], Senin:[07.00–23.00]",
+    "google_maps_url": "https://www.google.com/maps?cid=4347726020302726861",
+    "latitude": -8.1655851,
+    "longitude": 113.71012789999999,
+    "geom": {
+      "type": "Point",
+      "coordinates": [
+        113.71012789999999,
+        -8.1655851
+      ]
+    }
+  },
+  {
+    "category": "Futsal",
+    "name": "Zona Futsal",
+    "address": "Jl. Tidar No.17, Kloncing, Karangrejo, Kec. Sumbersari, Kabupaten Jember, Jawa Timur 68124",
+    "description": "Lapangan Futsal",
+    "phone": "0895-3654-42639",
+    "rating": 4.5,
+    "review_count": 1133,
+    "opening_hours": "Selasa:[07.00–23.30], Rabu:[07.00–23.30], Kamis:[07.00–23.30], Jumat:[07.00–23.30], Sabtu:[07.00–23.30], Minggu:[07.00–23.00], Senin:[07.00–23.30]",
+    "google_maps_url": "https://www.google.com/maps?cid=14511612512693815114",
+    "latitude": -8.169812799999999,
+    "longitude": 113.7262148,
+    "geom": {
+      "type": "Point",
+      "coordinates": [
+        113.7262148,
+        -8.169812799999999
+      ]
+    }
+  },
+  {
+    "category": "Gym/Fitness",
+    "name": "AMM Gym",
+    "address": "Jl. Mastrip No.73-75, Krajan Barat, Sumbersari, Kec. Sumbersari, Kabupaten Jember, Jawa Timur 68121",
+    "description": "Tempat Fitness",
+    "phone": null,
+    "rating": 4.8,
+    "review_count": 171,
+    "opening_hours": "Selasa:[08.00–21.00], Rabu:[08.00–21.00], Kamis:[08.00–21.00], Jumat:[08.00–21.00], Sabtu:[08.00–21.00], Minggu:[08.00–21.00], Senin:[08.00–21.00]",
+    "google_maps_url": "https://www.google.com/maps?cid=767775747436946799",
+    "latitude": -8.1649506,
+    "longitude": 113.7247129,
+    "geom": {
+      "type": "Point",
+      "coordinates": [
+        113.7247129,
+        -8.1649506
+      ]
+    }
+  },
+  {
+    "category": "Gym/Fitness",
+    "name": "AMM GYM II",
+    "address": "RPJ6+8J8, Tegal Boto Lor, Sumbersari, Kec. Sumbersari, Kabupaten Jember, Jawa Timur 68121",
+    "description": "Tempat Fitness",
+    "phone": "0812-3366-2828",
+    "rating": 4.8,
+    "review_count": 56,
+    "opening_hours": "Selasa:[08.00–21.00], Rabu:[08.00–21.00], Kamis:[08.00–21.00], Jumat:[08.00–21.00], Sabtu:[08.00–21.00], Minggu:[08.00–21.00], Senin:[08.00–21.00]",
+    "google_maps_url": "https://www.google.com/maps?cid=11370763921129242297",
+    "latitude": -8.169206599999999,
+    "longitude": 113.7115917,
+    "geom": {
+      "type": "Point",
+      "coordinates": [
+        113.7115917,
+        -8.169206599999999
+      ]
+    }
+  },
+  {
+    "category": "Gym/Fitness",
+    "name": "BELVI PRIVAT GYM",
+    "address": "Jl. Letjen Suprapto XIV Jl. Perumahan Bamboo Residence No.Blok D12, Lingkungan Sumberdand, Kebonsari, Kec. Sumbersari, Kabupaten Jember, Jawa Timur 68122",
+    "description": "Tempat Fitness",
+    "phone": "0813-3150-4765",
+    "rating": 43,
+    "review_count": 43,
+    "opening_hours": "Selasa:[06.00–20.00], Rabu:[06.00–20.00], Kamis:[06.00–20.00], Jumat:[06.00–20.00], Sabtu:[06.00–20.00], Minggu:[Tutup], Senin:[06.00–20.00]",
+    "google_maps_url": "https://www.google.com/maps?cid=18276198944530212621",
+    "latitude": -8.183925499999999,
+    "longitude": 113.6966193,
+    "geom": {
+      "type": "Point",
+      "coordinates": [
+        113.6966193,
+        -8.183925499999999
+      ]
+    }
+  },
+  {
+    "category": "Gym/Fitness",
+    "name": "BENGKEL OTOT JEMBER",
+    "address": "Jl. Pangandaran, Tlogo Wetan, Antirogo, Kec. Sumbersari, Kabupaten Jember, Jawa Timur 68124",
+    "description": "Tempat Fitness",
+    "phone": "0823-3174-2599",
+    "rating": 5,
+    "review_count": 44,
+    "opening_hours": "Selasa:[08.00–21.00], Rabu:[08.00–21.00], Kamis:[08.00–21.00], Jumat:[08.00–21.00], Sabtu:[08.00–21.00], Minggu:[15.00–21.00], Senin:[08.00–21.00]",
+    "google_maps_url": "https://www.google.com/maps?cid=14683027780062093090",
+    "latitude": -8.1493514,
+    "longitude": 113.734128,
+    "geom": {
+      "type": "Point",
+      "coordinates": [
+        113.734128,
+        -8.1493514
+      ]
+    }
+  },
+  {
+    "category": "Gym/Fitness",
+    "name": "CONDROMOWO GYM 509",
+    "address": "RP8G+PV6, Kali Oktak, Karangrejo, Kec. Sumbersari, Kabupaten Jember, Jawa Timur 68124",
+    "description": "Tempat Fitness",
+    "phone": "0812-3117-0509",
+    "rating": 5,
+    "review_count": 16,
+    "opening_hours": "Selasa:[08.00–21.00], Rabu:[08.00–21.00], Kamis:[08.00–21.00], Jumat:[08.00–21.00], Sabtu:[08.00–21.00], Minggu:[Tutup], Senin:[08.00–21.00]",
+    "google_maps_url": "https://www.google.com/maps?cid=7997691465164019359",
+    "latitude": -8.1828984,
+    "longitude": 113.7277651,
+    "geom": {
+      "type": "Point",
+      "coordinates": [
+        113.7277651,
+        -8.1828984
+      ]
+    }
+  },
+  {
+    "category": "Gym/Fitness",
+    "name": "Es sari tebu asli kediri cabang Jl. Kaliurang",
+    "address": "Jl. Riau No.35, Krajan Barat, Sumbersari, Kec. Sumbersari, Kabupaten Jember, Jawa Timur 68121",
+    "description": "Pusat kebugaran",
+    "phone": "0858-5495-3417",
+    "rating": 5,
+    "review_count": 1,
+    "opening_hours": "Selasa:[09.00–16.30], Rabu:[09.00–16.30], Kamis:[09.00–16.30], Jumat:[09.00–16.30], Sabtu:[09.00–16.30], Minggu:[09.00–16.30], Senin:[09.00–16.30]",
+    "google_maps_url": "https://www.google.com/maps?cid=6214620610381202626",
+    "latitude": -8.1675003,
+    "longitude": 113.72496489999999,
+    "geom": {
+      "type": "Point",
+      "coordinates": [
+        113.72496489999999,
+        -8.1675003
+      ]
+    }
+  },
+  {
+    "category": "Gym/Fitness",
+    "name": "FIT GYM",
+    "address": "Jl. Riau No.15a, Krajan Barat, Sumbersari, Kec. Sumbersari, Kabupaten Jember, Jawa Timur 68121",
+    "description": "Tempat Fitness",
+    "phone": "0823-3393-6813",
+    "rating": 5,
+    "review_count": 24,
+    "opening_hours": "Selasa:[07.00–22.00], Rabu:[07.00–22.00], Kamis:[07.00–22.00], Jumat:[07.00–22.00], Sabtu:[07.00–22.00], Minggu:[07.00–22.00], Senin:[07.00–22.00]",
+    "google_maps_url": "https://www.google.com/maps?cid=7612334357730418006",
+    "latitude": -8.168599,
+    "longitude": 113.722442,
+    "geom": {
+      "type": "Point",
+      "coordinates": [
+        113.722442,
+        -8.168599
+      ]
+    }
+  },
+  {
+    "category": "Gym/Fitness",
+    "name": "FIT GYM 2",
+    "address": "Jl. Kalimantan No.8, Krajan Timur, Sumbersari, Kec. Sumbersari, Kabupaten Jember, Jawa Timur 68121",
+    "description": "Pusat Kebugaran",
+    "phone": "0851-1988-5648",
+    "rating": 4.7,
+    "review_count": 6,
+    "opening_hours": "Selasa:[07.00–22.00], Rabu:[07.00–22.00], Kamis:[07.00–22.00], Jumat:[07.00–22.00], Sabtu:[07.00–22.00], Minggu:[07.00–22.00], Senin:[07.00–22.00]",
+    "google_maps_url": "https://www.google.com/maps?cid=1644863108905436968",
+    "latitude": -8.1595243,
+    "longitude": 113.7141221,
+    "geom": {
+      "type": "Point",
+      "coordinates": [
+        113.7141221,
+        -8.1595243
+      ]
+    }
+  },
+  {
+    "category": "Gym/Fitness",
+    "name": "Forza Gym & Fitness",
+    "address": "Jl. Kaliurang No.1, Krajan Barat, Sumbersari, Kec. Sumbersari, Kabupaten Jember, Jawa Timur 68121",
+    "description": "Pusat Kebugaran",
+    "phone": "0878-5740-6860",
+    "rating": 4.7,
+    "review_count": 24,
+    "opening_hours": "Selasa:[07.00–22.00], Rabu:[07.00–22.00], Kamis:[07.00–22.00], Jumat:[07.00–22.00], Sabtu:[07.00–22.00], Minggu:[07.00–22.00], Senin:[07.00–22.00]",
+    "google_maps_url": "https://www.google.com/maps?cid=18261505567873746326",
+    "latitude": -8.1678867,
+    "longitude": 113.72609779999999,
+    "geom": {
+      "type": "Point",
+      "coordinates": [
+        113.72609779999999,
+        -8.1678867
+      ]
+    }
+  },
+  {
+    "category": "Gym/Fitness",
+    "name": "J&J Zumba Studio",
+    "address": "RP92+98R, Jl. Letjen Suprapto IV, Lingkungan Sumberdand, Kebonsari, Kec. Sumbersari, Kabupaten Jember, Jawa Timur 68122",
+    "description": "Tempat Fitness",
+    "phone": "0812-3379-9474",
+    "rating": 4.7,
+    "review_count": 16,
+    "opening_hours": "43",
+    "google_maps_url": "https://www.google.com/maps?cid=11259574181926721561",
+    "latitude": -8.181517699999999,
+    "longitude": 113.7007701,
+    "geom": {
+      "type": "Point",
+      "coordinates": [
+        113.7007701,
+        -8.181517699999999
+      ]
+    }
+  },
+  {
+    "category": "Gym/Fitness",
+    "name": "Klub Kampus Sehat",
+    "address": "Jl. Sumatra No.4, Tegal Boto Lor, Sumbersari, Kec. Sumbersari, Kabupaten Jember, Jawa Timur 68121",
+    "description": "Pusat kebugaran",
+    "phone": "0812-5958-7029",
+    "rating": 5,
+    "review_count": 3,
+    "opening_hours": "Selasa:[07.00–10.30], Rabu:[07.00–10.30], Kamis:[07.00–10.30], Jumat:[07.00–10.30], Sabtu:[07.00–10.30], Minggu:[Tutup], Senin:[07.00–10.30]",
+    "google_maps_url": "https://www.google.com/maps?cid=414981320533144121",
+    "latitude": -8.1686111,
+    "longitude": 113.7107946,
+    "geom": {
+      "type": "Point",
+      "coordinates": [
+        113.7107946,
+        -8.1686111
+      ]
+    }
+  },
+  {
+    "category": "Gym/Fitness",
+    "name": "Mega Soul Club",
+    "address": "RPVH+83W, Lingkungan Panji, Tegalgede, Kec. Sumbersari, Kabupaten Jember, Jawa Timur 68124",
+    "description": "Pusat kebugaran",
+    "phone": null,
+    "rating": 5,
+    "review_count": 1,
+    "opening_hours": "43",
+    "google_maps_url": "https://www.google.com/maps?cid=6960180268240418508",
+    "latitude": -8.1566341,
+    "longitude": 113.7277063,
+    "geom": {
+      "type": "Point",
+      "coordinates": [
+        113.7277063,
+        -8.1566341
+      ]
+    }
+  },
+  {
+    "category": "Gym/Fitness",
+    "name": "Militan Fitness",
+    "address": "RP52+QQW, Lingkungan Krajan, Kebonsari, Kec. Sumbersari, Kabupaten Jember, Jawa Timur 68122",
+    "description": "Tempat Fitness",
+    "phone": null,
+    "rating": 3.4,
+    "review_count": 5,
+    "opening_hours": "Selasa:[10.00–21.00], Rabu:[10.00–21.00], Kamis:[10.00–21.00], Jumat:[10.00–21.00], Sabtu:[10.00–21.00], Minggu:[10.00–21.00], Senin:[10.00–21.00]",
+    "google_maps_url": "https://www.google.com/maps?cid=8907922520924957764",
+    "latitude": -8.1905175,
+    "longitude": 113.70195439999999,
+    "geom": {
+      "type": "Point",
+      "coordinates": [
+        113.70195439999999,
+        -8.1905175
+      ]
+    }
+  },
+  {
+    "category": "Gym/Fitness",
+    "name": "NgeGym 99",
+    "address": "Jl. Karimata Gg. Ruko No.88 C, Gumuk Kerang, Sumbersari, Kec. Sumbersari, Kabupaten Jember, Jawa Timur 68121",
+    "description": "Tempat Fitness",
+    "phone": "0852-3609-0999",
+    "rating": 5,
+    "review_count": 125,
+    "opening_hours": "Selasa:[08.00–21.00], Rabu:[08.00–21.00], Kamis:[08.00–21.00], Jumat:[08.00–21.00], Sabtu:[08.00–21.00], Minggu:[Tutup], Senin:[08.00–21.00]",
+    "google_maps_url": "https://www.google.com/maps?cid=1129526214256672070",
+    "latitude": -8.1734255,
+    "longitude": 113.7198914,
+    "geom": {
+      "type": "Point",
+      "coordinates": [
+        113.7198914,
+        -8.1734255
+      ]
+    }
+  },
+  {
+    "category": "Gym/Fitness",
+    "name": "Niet'z Gym Studio",
+    "address": "Gg. Paving No.12, Krajan Barat, Sumbersari, Kec. Sumbersari, Kabupaten Jember, Jawa Timur 68121",
+    "description": "Tempat Fitness",
+    "phone": "0812-8347-1516",
+    "rating": 4.8,
+    "review_count": 54,
+    "opening_hours": "Selasa:[08.00–21.30], Rabu:[08.00–21.30], Kamis:[08.00–21.30], Jumat:[08.00–21.30], Sabtu:[08.00–21.30], Minggu:[08.00–21.30], Senin:[08.00–21.30]",
+    "google_maps_url": "https://www.google.com/maps?cid=10474716441027133966",
+    "latitude": -8.1698414,
+    "longitude": 113.7225278,
+    "geom": {
+      "type": "Point",
+      "coordinates": [
+        113.7225278,
+        -8.1698414
+      ]
+    }
+  },
+  {
+    "category": "Gym/Fitness",
+    "name": "Sanggar senam Gumilang",
+    "address": "Rukos Tidar Asri, Krajan Barat, Sumbersari, Kec. Sumbersari, Kabupaten Jember, Jawa Timur 68121",
+    "description": "Tempat Fitness",
+    "phone": "0812-3455-5338",
+    "rating": 4.9,
+    "review_count": 77,
+    "opening_hours": "43",
+    "google_maps_url": "https://www.google.com/maps?cid=15628987583498816480",
+    "latitude": -8.1681186,
+    "longitude": 113.7255574,
+    "geom": {
+      "type": "Point",
+      "coordinates": [
+        113.7255574,
+        -8.1681186
+      ]
+    }
+  },
+  {
+    "category": "Gym/Fitness",
+    "name": "Sport Hall Universitas Jember",
+    "address": "RPP7+XQX, Krajan Timur, Sumbersari, Kec. Sumbersari, Kabupaten Jember, Jawa Timur 68121",
+    "description": "Tempat Fitness",
+    "phone": null,
+    "rating": 4.4,
+    "review_count": 12,
+    "opening_hours": "43",
+    "google_maps_url": "https://www.google.com/maps?cid=18000037202691928919",
+    "latitude": -8.1625117,
+    "longitude": 113.7144757,
+    "geom": {
+      "type": "Point",
+      "coordinates": [
+        113.7144757,
+        -8.1625117
+      ]
+    }
+  },
+  {
+    "category": "Gym/Fitness",
+    "name": "TRI GYM JEMBER",
+    "address": "Jl. Kalimantan No.57, Krajan Timur, Sumbersari, Kec. Sumbersari, Kabupaten Jember, Jawa Timur 68121",
+    "description": "Tempat Fitness",
+    "phone": "0812-1652-3194",
+    "rating": 4.4,
+    "review_count": 222,
+    "opening_hours": "Selasa:[07.30–22.00], Rabu:[07.30–21.00], Kamis:[07.30–21.00], Jumat:[07.30–11.00], Sabtu:[07.30–21.00], Minggu:[07.30–11.00], Senin:[07.30–21.00]",
+    "google_maps_url": "https://www.google.com/maps?cid=9769532648943682050",
+    "latitude": -8.1663003,
+    "longitude": 113.71164429999999,
+    "geom": {
+      "type": "Point",
+      "coordinates": [
+        113.71164429999999,
+        -8.1663003
+      ]
+    }
+  },
+  {
+    "category": "Gym/Fitness",
+    "name": "Tuina health care Jember",
+    "address": "Jl. Tawang Mangu No.190, Lingkungan Krajan Bar, Tegalgede, Kec. Sumbersari, Kabupaten Jember, Jawa Timur 68124",
+    "description": "Pusat kebugaran",
+    "phone": null,
+    "rating": 4.3,
+    "review_count": 3,
+    "opening_hours": "Selasa:[08.00–17.00], Rabu:[Tutup], Kamis:[Tutup], Jumat:[Tutup], Sabtu:[Tutup], Minggu:[Tutup], Senin:[08.00–17.00]",
+    "google_maps_url": "https://www.google.com/maps?cid=2215921762614148641",
+    "latitude": -8.1527482,
+    "longitude": 113.73172079999999,
+    "geom": {
+      "type": "Point",
+      "coordinates": [
+        113.73172079999999,
+        -8.1527482
+      ]
+    }
+  },
+  {
+    "category": "Gym/Fitness",
+    "name": "UDDHATA GYM",
+    "address": "Asmil Yon, Artileri Medan 8, Jl. Letjend Suprapto No.169, Lingkungan Krajan, Kebonsari, Kec. Sumbersari, Kabupaten Jember, Jawa Timur 68122",
+    "description": "Tempat Fitness",
+    "phone": "0852-3400-0045",
+    "rating": 5,
+    "review_count": 20,
+    "opening_hours": "Selasa:[07.30–22.00], Rabu:[07.30–22.00], Kamis:[07.30–22.00], Jumat:[07.30–22.00], Sabtu:[07.30–22.00], Minggu:[07.30–22.00], Senin:[07.30–22.00]",
+    "google_maps_url": "https://www.google.com/maps?cid=18059795860055438611",
+    "latitude": -8.189638799999999,
+    "longitude": 113.70242019999999,
+    "geom": {
+      "type": "Point",
+      "coordinates": [
+        113.70242019999999,
+        -8.189638799999999
+      ]
+    }
+  },
+  {
+    "category": "Tenis",
+    "name": "Battle elit",
+    "address": "VP3M+Q6M, Plinggan, Antirogo, Kec. Sumbersari, Kabupaten Jember, Jawa Timur 68125",
+    "description": "Lapangan Tenis",
+    "phone": null,
+    "rating": 5,
+    "review_count": 1,
+    "opening_hours": "34",
+    "google_maps_url": "https://www.google.com/maps?cid=9679732360091441829",
+    "latitude": -8.1455405,
+    "longitude": 113.7330527,
+    "geom": {
+      "type": "Point",
+      "coordinates": [
+        113.7330527,
+        -8.1455405
+      ]
+    }
+  },
+  {
+    "category": "Tenis",
+    "name": "Lapangan Tenis",
+    "address": "RPP7+VPP, Jl. Universitas Jember, Krajan Timur, Sumbersari, Kec. Sumbersari, Kabupaten Jember, Jawa Timur 68121",
+    "description": "Lapangan Tenis",
+    "phone": null,
+    "rating": 4.5,
+    "review_count": 29,
+    "opening_hours": "34",
+    "google_maps_url": "https://www.google.com/maps?cid=4226868683023943665",
+    "latitude": -8.162784199999999,
+    "longitude": 113.71431919999999,
+    "geom": {
+      "type": "Point",
+      "coordinates": [
+        113.71431919999999,
+        -8.162784199999999
+      ]
+    }
+  },
+  {
+    "category": "Tenis",
+    "name": "Lapangan Tenis POLIJE",
+    "address": "Jl. Mastrip No.164, Lingkungan Panji, Tegalgede, Kec. Sumbersari, Kabupaten Jember, Jawa Timur 68121",
+    "description": "Lapangan Tenis",
+    "phone": null,
+    "rating": 4,
+    "review_count": 4,
+    "opening_hours": "Selasa:[Buka 24 jam], Rabu:[Buka 24 jam], Kamis:[Buka 24 jam], Jumat:[Buka 24 jam], Sabtu:[Buka 24 jam], Minggu:[Buka 24 jam], Senin:[Buka 24 jam]",
+    "google_maps_url": "https://www.google.com/maps?cid=15130259668566216878",
+    "latitude": -8.1592064,
+    "longitude": 113.72102369999999,
+    "geom": {
+      "type": "Point",
+      "coordinates": [
+        113.72102369999999,
+        -8.1592064
+      ]
+    }
+  },
+  {
+    "category": "Tenis",
+    "name": "Lapangan Tenis Yon Armed 8",
+    "address": "RP52+QWR, Lingkungan Krajan, Kebonsari, Kec. Sumbersari, Kabupaten Jember, Jawa Timur 68122",
+    "description": "Lapangan Tenis",
+    "phone": null,
+    "rating": 34,
+    "review_count": 34,
+    "opening_hours": "34",
+    "google_maps_url": "https://www.google.com/maps?cid=6413509672454265386",
+    "latitude": -8.190515399999999,
+    "longitude": 113.7022672,
+    "geom": {
+      "type": "Point",
+      "coordinates": [
+        113.7022672,
+        -8.190515399999999
+      ]
+    }
+  },
+  {
+    "category": "Tenis",
+    "name": "WISMA SERBAGUNA RW 17 SBD KEBONSARI JEMBER",
+    "address": "Lingkungan Sumberdand, Kebonsari, Kec. Sumbersari, Kabupaten Jember, Jawa Timur 68122",
+    "description": "Gedung Olahraga Tenis Meja",
+    "phone": "0813-3677-5758",
+    "rating": 5,
+    "review_count": 1,
+    "opening_hours": "Selasa:[Buka 24 jam], Rabu:[Buka 24 jam], Kamis:[Buka 24 jam], Jumat:[Buka 24 jam], Sabtu:[Buka 24 jam], Minggu:[Buka 24 jam], Senin:[Buka 24 jam]",
+    "google_maps_url": "https://www.google.com/maps?cid=12672203273791881927",
+    "latitude": -8.179013099999999,
+    "longitude": 113.7023179,
+    "geom": {
+      "type": "Point",
+      "coordinates": [
+        113.7023179,
+        -8.179013099999999
+      ]
+    }
+  }
+]
